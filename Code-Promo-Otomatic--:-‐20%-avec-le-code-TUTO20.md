@@ -1,4 +1,4 @@
-# 🚀 GROS DEAL OTOMATIC AI : -20% sur tout avec le code **TUTO20** ! 🚀  
+# 🚀 CODE PROMO OTOMATIC : -20% sur tout avec le code **TUTO20** ! 🚀  
 
 ## 🔥 Un outil ultra-puissant pour automatiser la création de contenu avec l’IA ! 🔥  
 
