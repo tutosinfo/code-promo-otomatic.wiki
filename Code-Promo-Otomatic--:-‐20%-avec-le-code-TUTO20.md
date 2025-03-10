@@ -8,6 +8,9 @@ J’ai négocié pour vous un **code promo EXCLUSIF** qui vous offre **-20%** su
 - ✅ **La licence LIFETIME** (Accès à vie, sites illimités, ROI max 💰)  
 - ✅ **Le Bundle Complet** (inclut les meilleurs outils de Freudix.Studio)  
 
+![image](https://github.com/user-attachments/assets/79686d91-95cf-4439-8fe6-ce0e2a190efe)
+
+
 ### 🎯 Comment en profiter ?  
 **C’est simple :**  
 Ajoutez **TUTO20** dans la case "Code Promo" et bénéficiez immédiatement des **-20% de réduction** !  
